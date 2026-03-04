@@ -1,0 +1,8 @@
+{
+  "name": "Zen Ai",
+  "description": "A comprehensive AI hub featuring the latest Gemini 3 and Veo models for chat, image generation, video creation, and speech synthesis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
